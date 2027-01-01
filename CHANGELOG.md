@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.1 (January 2027)
+
+- New monthly sales chart: what you sold each month and how much of it eBay kept. Point at a month, tap it or use the arrow keys to see its numbers.
+- Fixed: loading two reports that cover the same dates, downloaded at different times, could count some sales twice. One report on its own was always counted correctly.
+- The month by month table now shows every month at once, with no scrolling inside the table
+- Printed reports and PDFs no longer cut off the Profit column
+- More space at the edges of the tables, so they are easier to read
+- The quick-start guide is updated for 1.1
+
 ## Free tools (November 2026)
 
 - New free [eBay fee calculator](https://takehomesellers.com/ebay-fee-calculator) on the website (17 November 2026): every eBay fee for one sale, your payout, profit, margin and break-even price, the price for a target profit, and a link to share a calculation. Covers every eBay.com (US) category and Store level, with fee rates checked on 12 November 2026.

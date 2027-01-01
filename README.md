@@ -33,7 +33,7 @@ eBay pays out what's left after its fees. What your stock, packaging and refunds
 |---|---|
 | **Your real profit** after eBay fees, Promoted Listings, postage labels, refunds and your own costs | ![The full breakdown](assets/screenshots/results.jpg) |
 | **Orders that lost money**, with one tick, including returns where you got the item back | ![Orders that lost money](assets/screenshots/orders.jpg) |
-| **Every month at a glance**: sales, eBay's share, costs and profit | ![Month by month](assets/screenshots/months.jpg) |
+| **Every month at a glance**: a chart of your sales and eBay's share, then every month's costs and profit | ![Monthly sales chart above a table of sales, eBay's share, costs and profit for each month](assets/screenshots/months.jpg) |
 | **Every eBay charge counted**, like your store subscription and fees not tied to one order | ![Other eBay charges](assets/screenshots/charges.jpg) |
 | **Your costs, your way**: type a cost per item, or use one percentage estimate for the rest | ![Item costs](assets/screenshots/costs.jpg) |
 | **Packaging and supplies too**: bubble wrap, boxes, postage bought elsewhere | ![Other costs](assets/screenshots/othercosts.jpg) |
